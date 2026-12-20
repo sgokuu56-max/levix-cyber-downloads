@@ -1,0 +1,10 @@
+{
+  "version": "1.0.8",
+  "file": "LEVIX-Cyber-Setup-1.0.8.exe",
+  "sha256": "af3928efb1a70fb4ef8060b5a8fb1f70680a975e469d57c0f684eb7b400f5ae8",
+  "size": 15009119,
+  "notes": "Melhorias na gestão dos computadores.",
+  "sig": "ef396af1b75e4b0be968d653e05c0153c110f82fcf97eafb8fa007b400aa03f333a1100c7e39921f6a842d99a39713ef086d4089c071d1f1c9004491ddfc5804",
+  "info": "{\"date\":\"2026-12-20\",\"improvements\":[\"Melhorias na gestão dos computadores.\"],\"minVersion\":\"1.0.8\"}",
+  "infoSig": "883d1f4030e3b581c2fb01188bd058efefc94424bac7463755fa7e1ad846d9418a2f5ba4eaaaf3c7eddf49fe62ebe48b6b75d8f3e0c6afda2827e3a193617905"
+}
