@@ -1,0 +1,10 @@
+{
+  "version": "1.0.9",
+  "file": "LEVIX-Cyber-Setup-1.0.9.exe",
+  "sha256": "152bc1beac4e7efaf4b7dde0f75cc403d39883b353423b437948e2d2ba1eb36d",
+  "size": 14481661,
+  "notes": "O Word guarda-se sozinho no computador assim que fica pronto. Trabalhos em francês e inglês com os títulos nesse idioma. Se o serviço falhar antes de entregar um Word, o crédito volta ao saldo. A Caixa e o Início já contam os certificados. As listas abrem mais depressa. As contas com < e > já não pe",
+  "sig": "42dc94978222e76c938a73f4f8c09ecffc4fb744a2e6f6f200bcdefea21f258b5a03cc271e31b80fefaa04b77c038619204fd0aaa914df3eb3463f91912f0508",
+  "info": "{\"date\":\"2027-01-01\",\"features\":[\"O Word guarda-se sozinho no computador assim que fica pronto.\",\"Trabalhos em francês e inglês com os títulos nesse idioma.\"],\"improvements\":[\"Se o serviço falhar antes de entregar um Word, o crédito volta ao saldo.\",\"A Caixa e o Início já contam os certificados.\",\"As listas abrem mais depressa.\"],\"fixes\":[\"As contas com < e > já não perdem texto no Word.\",\"As datas ficam inteiras nos títulos dos capítulos.\",\"Mudar o nome do cliente já não esconde o Word dele.\",\"Listas de alunos com \\\"Nome do estudante\\\" são lidas bem, e dois alunos com o mesmo nome ficam os dois.\",\"Um logótipo grande já não dá erro.\"],\"security\":[\"Os créditos ficam mais protegidos quando a internet ou o serviço falham.\"],\"minVersion\":\"1.0.9\"}",
+  "infoSig": "20de0e83ddc4712419107e99b5154abfc7f3997ddb27bb2c8832cc276c09bfdf7489e1074eeb052bcfee3b2d7486891e677e0cb1a9602c0e69043ad0c3c1bc08"
+}
